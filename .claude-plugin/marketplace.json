@@ -1,0 +1,15 @@
+{
+  "name": "project-manager-plugin",
+  "description": "The project manager (pm.dru.so) for Claude: its connector and a few everyday skills.",
+  "owner": {
+    "name": "The project manager's maintainer",
+    "url": "https://pm.dru.so"
+  },
+  "plugins": [
+    {
+      "name": "project-manager",
+      "source": "./",
+      "description": "Your ongoing work, decisions and notes, kept across conversations: the connector, and skills to get started, plan your day and wrap up a session."
+    }
+  ]
+}
