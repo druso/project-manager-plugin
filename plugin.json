@@ -9,7 +9,7 @@
     "url": "https://pm.dru.so"
   },
   "homepage": "https://pm.dru.so",
-  "repository": "https://github.com/<owner>/project-manager-plugin",
+  "repository": "https://github.com/druso/project-manager-plugin",
   "license": "MIT",
   "privacyPolicyUrl": "https://pm.dru.so/privacy",
   "termsOfServiceUrl": "https://pm.dru.so/terms",

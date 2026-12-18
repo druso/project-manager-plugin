@@ -21,12 +21,12 @@ maintainer; otherwise the sign-in page says it isn't on the invitation list.
 
 ## Install
 
-Replace `<owner>` with the GitHub account that hosts this repository. Each assistant signs in once, in the
+Replace `druso` with the GitHub account that hosts this repository. Each assistant signs in once, in the
 browser; after that the plugin updates itself where the assistant allows it (turn that on as below).
 
 ### Claude: claude.ai, Claude Desktop, Cowork (personal plans)
 
-1. Customize → **Plugins** → **Add** → **Add marketplace** → `<owner>/project-manager-plugin`.
+1. Customize → **Plugins** → **Add** → **Add marketplace** → `druso/project-manager-plugin`.
 2. Install **Project manager**, and turn on **Sync automatically** for the marketplace.
 3. On the plugin's page, **Connect** the `pm` connector and sign in. If you had already added the project
    manager as a connector with the same address, it shows **Connected**: there is one set of tools, not two.
@@ -38,7 +38,7 @@ which is the owner's choice.
 ### Claude Code
 
 ```text
-/plugin marketplace add <owner>/project-manager-plugin
+/plugin marketplace add druso/project-manager-plugin
 /plugin install project-manager@project-manager-plugin
 ```
 
@@ -49,7 +49,7 @@ one set of tools.
 ### Codex
 
 ```bash
-codex plugin marketplace add <owner>/project-manager-plugin
+codex plugin marketplace add druso/project-manager-plugin
 ```
 
 Then, in Codex, `/plugins` → the **Project manager** marketplace → install **project-manager**, and sign in
@@ -71,9 +71,9 @@ tried on a real install yet: if you try one, please [report how it went](#report
 - **ChatGPT desktop app:** Plugins → add this repository's marketplace (it reads
   `.agents/plugins/marketplace.json`, or the Claude one), install **project-manager**, sign in when asked.
 - **VS Code + GitHub Copilot:** Command Palette → **Chat: Install Plugin from Source** →
-  `https://github.com/<owner>/project-manager-plugin` → User. Start the `pm` server and allow the sign-in
+  `https://github.com/druso/project-manager-plugin` → User. Start the `pm` server and allow the sign-in
   when asked.
-- **Google Antigravity:** `agy plugin install https://github.com/<owner>/project-manager-plugin`, then sign in
+- **Google Antigravity:** `agy plugin install https://github.com/druso/project-manager-plugin`, then sign in
   when the plugin shows "Sign in required" (Customizations → Installed).
 - **Cursor (now Grok Build):** a team admin imports this repository as a team marketplace (Dashboard →
   Plugins → Add marketplace → Import from a repository), then members install it from Customize. Alone:
@@ -89,7 +89,7 @@ always win over them.
 
 ## Report a problem
 
-Open an issue on this repository (`https://github.com/<owner>/project-manager-plugin/issues`): which
+Open an issue on this repository (`https://github.com/druso/project-manager-plugin/issues`): which
 assistant and plan, what you did, what you expected and what happened (a screenshot of an error helps).
 Leave out anything private from your records.
 
