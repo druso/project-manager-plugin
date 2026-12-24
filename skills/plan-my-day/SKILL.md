@@ -11,7 +11,7 @@ description: Use when the user starts their day or a work session, or asks what 
    is up for a check, what is in progress, and anything the dashboard's notes point out. Give each task
    as its title with its page link (`[title](link)`), most pressing first. Leave out what doesn't need
    them today; offer the rest in one line.
-3. **Stop there and let them choose.** When they pick a task, open it (`get_task`) and read its status
+3. **Stop there and let them choose.** When they pick a task, open it (`get`) and read its status
    note and latest log before starting.
 
 If the user's own instructions say how they start their day (other tools to check, an order), follow

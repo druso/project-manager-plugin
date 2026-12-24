@@ -8,7 +8,7 @@ description: Use when the user wants to start with the project manager or set it
 The project manager keeps the user's ongoing work, decisions and notes across conversations. The service
 explains itself: follow what it says rather than this file where they differ.
 
-1. **Check that its tools are there** (`guide`, `get_dashboard`, `get_task`…; your client may show them
+1. **Check that its tools are there** (`guide`, `get_dashboard`, `get`…; your client may show them
    with a prefix). If they aren't, the service isn't connected or signed in: tell the user how, for their
    assistant, then stop.
    - Claude Code: run `/mcp`, choose `pm` (or the name they gave it), then Authenticate.
